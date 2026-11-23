@@ -94,18 +94,21 @@ This \(a\) is for **950nm wavelength**.
 
 ## TABULATION
 
-### Propagation Loss
-| Fiber Length | Input Amplitude (V) | Output Amplitude (V) |
-|--------------|----------------------|-----------------------|
-|              |                      |                       |
+<img width="846" height="702" alt="image" src="https://github.com/user-attachments/assets/4e7d3a98-c2ca-41f5-a477-0323b270dfe5" />
 
-### Bending Loss
-| Bending Diameter | Input Amplitude (V) | Output Amplitude (V) |
-|------------------|----------------------|-----------------------|
-|                  |                      |                       |
 
 ---
 
+## OUTPUT
+### Propagation loss
+<img width="689" height="490" alt="image" src="https://github.com/user-attachments/assets/04d74b6b-41ae-4831-b701-3a429a2d5d3f" />
+
+### Bending loss
+<img width="690" height="490" alt="image" src="https://github.com/user-attachments/assets/f6ec3c63-018f-4c43-a8bf-5f5b4597fea7" />
+
+
 ## RESULT
-- Propagation loss and bending losses for **660nm** and **950nm** wavelengths were measured.  
-- Attenuation values compared and bending loss characteristics plotted.  
+- Propagation loss and bending losses for **660nm** and **950nm** wavelengths were measured.
+- Attenuation values compared and bending loss characteristics plotted.
+
+
